@@ -1,0 +1,6 @@
+{
+  "name": "ThinkForge",
+  "description": "An AI-powered productivity and workspace platform that helps you organize ideas, manage tasks, collaborate on documents, and boost productivity with intelligent assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
